@@ -33,3 +33,5 @@ models:
   Airbnb_snowflake1:
     # Config indicated by + and applies to all files under models/example/
     +materialized: view
+    dim:
+      +materialized: table
