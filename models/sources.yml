@@ -1,0 +1,14 @@
+sources:
+  - name: my_source
+    description: "This is my source"
+    schema: RAW_AIRBNB
+    tables:
+      - name: my_hosts
+        identifier: raw_hosts
+        description: "This is my table"
+      - name: my_listings
+        identifier: raw_listings
+        description: "This is my second table"
+      - name: my_reviews
+        identifier: raw_reviews
+        description: "This is my third table"
